@@ -27,7 +27,7 @@ export const itineraryData = {
       }
     },
     "transfers": [
-      "Jamaica AirTrain (Terminal 8 -> Jamaica Station)",
+      "Jamaica AirTrain (T8 -> Jamaica Station)",
       "LIRR / Long Island Rail Road (Jamaica Station -> PENN Station)"
     ]
   },
@@ -36,16 +36,15 @@ export const itineraryData = {
       "day": 1,
       "date": "2026-11-30",
       "dayOfWeek": "Monday",
-      "title": "Arrival & Easy First Evening",
+      "title": "Arrival & Oscar Wilde Christmas Nightcap",
       "schedule": [
-        { "time": "21:00", "activity": "Travel & Bag Drop off / reach hotel (approx. 9:00 PM)", "type": "logistics" },
+        { "time": "21:00", "activity": "Arrive at SpringHill Suites Chelsea & drop bags", "type": "logistics" },
         { "time": "21:30", "activity": "Quick Refresh at Hotel", "type": "break" },
-        { "time": "22:00", "activity": "Dinner / Casual pizza slice", "type": "dining" },
-        { "time": "23:00", "activity": "Drinks / Bar (Obvio if energy permits)", "type": "drinks" }
+        { "time": "22:00", "activity": "Late-night bite: Los Tacos No. 1 or Ichiran", "type": "dining" },
+        { "time": "23:00", "activity": "Christmas nightcap 1 block from hotel: Oscar Wilde (45 W 27th St) or Patent Pending", "type": "drinks" }
       ],
       "lateNightFoodOptions": [
         { "name": "Ichiran", "closes": "22:30" },
-        { "name": "Dos Toros", "closes": "21:00" },
         { "name": "Los Tacos No. 1", "closes": "00:00" },
         { "name": "Black Iron Burger", "closes": "00:00" },
         { "name": "Fat Boy", "closes": "01:00" },
@@ -56,58 +55,43 @@ export const itineraryData = {
       "day": 2,
       "date": "2026-12-01",
       "dayOfWeek": "Tuesday",
-      "title": "Central Park / Bryant Park & Rockefeller Lighting Night",
-      "notes": "Wander through West Village (Bleecker St, Perry St, W 11th St, Washington Sq Park).",
+      "title": "Midtown Holiday Markets, SUMMIT & West Village Jazz",
+      "notes": "Papillon Bistro is closed in 2026; use The Lodge at Bryant Park for afternoon holiday drinks instead.",
       "schedule": [
-        { "time": "09:00", "activity": "Head to Apollo Bagels & Fellini Coffee (73 Greenwich Ave) for breakfast", "type": "breakfast" },
-        { "time": "10:00", "activity": "Short wander around West Village, then travel uptown", "type": "sightseeing" },
-        { "time": "11:00", "activity": "Saks Fifth Avenue window displays & St. Patrick's Cathedral (Alt: Emlilos)", "type": "sightseeing" },
-        { "time": "12:00", "activity": "Papillon Bar (Alt: Sushi Saikou)", "type": "drinks" },
-        { "time": "13:00", "activity": "Steakhouse lunch at Smith & Wollensky (BOOKED) (Alt: Shiki Omakase)", "type": "dining" },
-        { "time": "14:00", "activity": "Elf Experience ($55) / SUMMIT (Timed ticket at HERO, 19 W 49th St)", "type": "activity" },
-        { "time": "15:00", "activity": "See Rockefeller Tree & Ice Skating Rink", "type": "sightseeing" },
-        { "time": "16:00", "activity": "Grand Central Holiday Fair (Vanderbilt Hall & Main Concourse)", "type": "sightseeing" },
-        { "time": "17:00", "activity": "Bryant Park Christmas Market & Ice Skating", "type": "activity" },
-        { "time": "18:00", "activity": "Shopping on Fifth Ave / Macy's Herald Square (Saks Lights 5-11pm every 10 mins)", "type": "shopping" },
-        { "time": "19:30", "activity": "Dinner at Boucherie West Village (19:30)", "type": "dining" },
-        { "time": "20:00", "activity": "Bars: Katana Kitten / Dante West Village / Angel's Share / Employees Only", "type": "drinks" },
-        { "time": "21:00", "activity": "Live Music: Arthur's Tavern & Nublu", "type": "nightlife" },
-        { "time": "22:00", "activity": "Mama's Too Pizza (Angry Nona slice)", "type": "dining" }
-      ],
-      "extraIdeas": [
-        "Levain Upper East Side",
-        "Bloomingdale's Outlet",
-        "Brunch at Sarabeth's",
-        "Central Park Bike Rental",
-        "Night Ferry",
-        "Summit One Vanderbilt",
-        "Roosevelt Island Tram"
+        { "time": "09:00", "activity": "Apollo Bagels & Fellini Coffee (73 Greenwich Ave)", "type": "breakfast" },
+        { "time": "10:30", "activity": "Stroll Washington Square Park, Bleecker St & Perry St (Magnolia Bakery banana pudding)", "type": "sightseeing" },
+        { "time": "13:00", "activity": "Steakhouse lunch at Smith & Wollensky (BOOKED)", "type": "dining" },
+        { "time": "15:00", "activity": "SUMMIT One Vanderbilt (golden hour/sunset views)", "type": "activity" },
+        { "time": "16:30", "activity": "Grand Central Holiday Fair, Whispering Gallery & Transit Museum Holiday Train Show", "type": "sightseeing" },
+        { "time": "17:30", "activity": "Bryant Park Winter Village: Ice Skating, No Chewing Allowed Hot Chocolate & mulled wine at The Lodge", "type": "activity" },
+        { "time": "19:30", "activity": "Dinner at Boucherie West Village (TBC) or Emmett's", "type": "dining" },
+        { "time": "21:00", "activity": "Cocktails at Dante West Village / Employees Only, then live music at Arthur's Tavern & Nublu", "type": "nightlife" }
       ]
     },
     {
       "day": 3,
       "date": "2026-12-02",
       "dayOfWeek": "Wednesday",
-      "title": "East Village, Chinatown & Tokyo Record Bar",
+      "title": "Union Square Xmas Bars, Chinatown Crawl, SoHo & Tokyo Record Bar",
+      "notes": "Breakfast alternatives: Leon's Bagels (1235 Broadway) or Golden Diner.",
       "schedule": [
-        { "time": "09:00", "activity": "Buddies Coffee / Sunday Morning Bagel (Alt: Leon's Bagels, Golden Diner)", "type": "breakfast" },
+        { "time": "09:00", "activity": "Breakfast at Sunday Morning (11 W 25th St)", "type": "breakfast" },
+        { "time": "10:15", "activity": "Union Square Holiday Market + festive daytime drink at Pete's Tavern (129 E 18th St) or Lillie's Victorian (13 E 17th St)", "type": "sightseeing" },
         {
-          "time": "10:00",
+          "time": "11:30",
           "activity": "Chinatown Food Crawl",
           "type": "food_tour",
           "highlights": [
-            "Mei Lai Wah (Pork Buns)",
-            "Super Taste / Deluxe Green Bo / Joe's Ginger (Dumplings)",
-            "Shu Jiao Fu Zhou ($3.50 dumplings, $5 peanut noodles)",
-            "Hay Hay Roasted (Pork & Rice)",
-            "New Kim Tuong (Duck & Rice)"
+            "Pork Bun - Mei Lai Wah",
+            "Peanut Noodles & Dumplings - Shu Jiao Fu Zhou",
+            "Dumplings - Super Taste / Deluxe Green Bo",
+            "Roast Pork & Duck - Hay Hay Roasted / New Kim Tuong"
           ]
         },
-        { "time": "11:00", "activity": "Walk north into Nolita & SoHo for shopping", "type": "shopping" },
-        { "time": "12:00", "activity": "Stroll towards Washington Square Park & West Village", "type": "sightseeing" },
-        { "time": "14:00", "activity": "Lunch at Prince Street Pizza (27 Prince St) or L'Industrie Pizzeria (197 Grand St)", "type": "dining" },
-        { "time": "15:00", "activity": "Artful Posters & local browsing", "type": "shopping" },
-        { "time": "18:00", "activity": "Explore West Village evening atmosphere", "type": "sightseeing" },
+        { "time": "13:15", "activity": "Walk north into Nolita & SoHo: Prince Street Pizza (or L'Industrie) + Dominique Ansel Bakery (Cronut)", "type": "dining" },
+        { "time": "14:45", "activity": "SoHo shopping & cast-iron architecture stroll (Optional festive pitstop: Loreley Beer Garden heated winter garden)", "type": "shopping" },
+        { "time": "16:30", "activity": "Walk the High Line at dusk & warm up inside Chelsea Market", "type": "sightseeing" },
+        { "time": "18:30", "activity": "Pre-dinner aperitivo in Greenwich Village (Bar Pisellino)", "type": "drinks" },
         { "time": "20:00", "activity": "Tokyo Record Bar (127 MacDougal St) - RESERVED for 2 guests @ 8:00 PM", "type": "dining" }
       ]
     },
@@ -115,78 +99,95 @@ export const itineraryData = {
       "day": 4,
       "date": "2026-12-03",
       "dayOfWeek": "Thursday",
-      "title": "Brooklyn, DUMBO & Dyker Heights",
+      "title": "North Brooklyn Vinyl & Vintage, DUMBO Tree Lighting & Miracle on 9th St",
+      "notes": "Call Fiaschetteria Pistoia (+1 212-777-3355) between 4:30–5:00 PM to confirm your 7:00 PM table. Book Miracle on 9th Street on Resy.",
       "schedule": [
-        { "time": "09:00", "activity": "Travel to DUMBO & take Brooklyn / Manhattan Bridge photos (Optional: Baby Blues Luncheonette)", "type": "sightseeing" },
-        { "time": "11:00", "activity": "Win Son Bakery", "type": "bakery" },
-        { "time": "12:00", "activity": "Peter Pan Doughnuts / Doughnut Plant", "type": "bakery" },
-        { "time": "13:00", "activity": "Williamsburg Winter Village / Domino Park Ice Skating / Artists & Fleas", "type": "activity" },
-        { "time": "14:00", "activity": "Afternoon Snack (Renowned Taco Truck)", "type": "dining" },
-        { "time": "16:00", "activity": "DUMBO Washington St view, Brooklyn Bridge Park sunset", "type": "sightseeing" },
-        { "time": "17:00", "activity": "DUMBO Tree-Lighting Event (Tree lit at 5:30 PM)", "type": "event" },
-        { "time": "19:00", "activity": "Dinner: Fiaschetteria Pistoia (to be confirmed)", "type": "dining" },
-        { "time": "20:00", "activity": "Dyker Heights Christmas Lights (11th-13th Aves, 83rd-86th Sts)", "type": "sightseeing" },
-        { "time": "22:00", "activity": "Return to Hotel", "type": "logistics" }
+        { "time": "09:00", "activity": "Peter Pan Donut & Pastry Shop (Greenpoint, cash only)", "type": "bakery" },
+        { "time": "09:45", "activity": "Coffee & Vinyl at For The Record (1107 Manhattan Ave) + Greenpoint Vintage (Seven Wonders, Beacon's Closet, Dobbin St Vintage)", "type": "shopping" },
+        { "time": "11:30", "activity": "Early lunch at Win Son Bakery (Williamsburg, 164 Graham Ave - scallion pancake BEC & fan tuan)", "type": "dining" },
+        { "time": "13:00", "activity": "Williamsburg Vinyl, Vintage & Coffee (Rough Trade, Earwax Records, Awoke Vintage, L Train Vintage, Devoción)", "type": "shopping" },
+        { "time": "15:30", "activity": "Taco Truck Snack: Taqueria Ramirez (Greenpoint) or Birria-Landia (491 Metropolitan Ave, opens 4 PM)", "type": "dining" },
+        { "time": "16:30", "activity": "NYC Ferry from North Williamsburg to DUMBO (15 mins) & Washington St Manhattan Bridge view", "type": "sightseeing" },
+        { "time": "17:30", "activity": "DUMBO Archway Holiday Tree Lighting Ceremony (tree lit at 5:30 PM)", "type": "event" },
+        { "time": "18:15", "activity": "F train from York St to 2nd Ave (East Village)", "type": "logistics" },
+        { "time": "19:00", "activity": "Dinner at Fiaschetteria Pistoia (647 E 11th St - Confirm via phone)", "type": "dining" },
+        { "time": "20:45", "activity": "Miracle on 9th Street Christmas Pop-Up Bar (649 E 9th St) + Veniero's cannoli & live music at Rue B or Nublu", "type": "nightlife" }
       ]
     },
     {
       "day": 5,
       "date": "2026-12-04",
       "dayOfWeek": "Friday",
-      "title": "Bubby's, Central Park & Rockefeller 🎄",
+      "title": "Wall Street, Central Park, Radio City Rockettes & Fifth Ave Lights 🎄",
+      "notes": "Book the 4:00 PM Radio City Christmas Spectacular show (90 mins, no intermission) so you walk out right into the lit Rockefeller Tree & Saks Light Show.",
       "schedule": [
-        { "time": "09:00", "activity": "Conwell Coffee Hall (French toast & latte) or Bubby's", "type": "breakfast" },
-        { "time": "11:00", "activity": "Illuminated Wall Street / NYSE Christmas Tree & Trinity Church", "type": "sightseeing" },
-        { "time": "12:00", "activity": "9/11 Memorial & Oculus, then head uptown", "type": "sightseeing" },
-        { "time": "14:00", "activity": "Explore Central Park & ice skating at Wollman Rink", "type": "activity" },
-        { "time": "15:00", "activity": "Top of the Rock Observatory", "type": "sightseeing" },
-        { "time": "16:00", "activity": "Rockefeller Christmas Tree", "type": "sightseeing" },
-        { "time": "17:00", "activity": "Walk down Fifth Avenue festive windows & shops", "type": "sightseeing" },
-        { "time": "20:00", "activity": "Special Dinner: Sushi Nakazawa / Raoul's / Fiaschetteria Pistoia / Thai Diner", "type": "dining" }
+        { "time": "09:00", "activity": "Conwell Coffee Hall (Financial District - French toast & latte in historic bank lobby)", "type": "breakfast" },
+        { "time": "10:30", "activity": "NYSE / Wall Street Christmas Tree, Trinity Church, 9/11 Memorial, Oculus Holiday Market & festive drink at The Dead Rabbit", "type": "sightseeing" },
+        { "time": "12:15", "activity": "Uptown to Central Park: Levain Bakery cookie (or Mama's Too Angry Nona slice)", "type": "dining" },
+        { "time": "13:00", "activity": "Central Park stroll, Wollman Rink ice skating & Glace Frozen Hot Chocolate", "type": "activity" },
+        { "time": "14:45", "activity": "The Plaza Hotel Lobby Christmas Tree & Palm Court decorations", "type": "sightseeing" },
+        { "time": "16:00", "activity": "Radio City Christmas Spectacular Starring The Rockettes (1260 6th Ave - arrive by 3:25 PM)", "type": "event" },
+        { "time": "17:30", "activity": "Fifth Avenue Holiday Lights Walk: Illuminated Rockefeller Center Tree, St. Patrick's Cathedral, Saks Light Show (5–11 PM) & Cartier Red Ribbon", "type": "sightseeing" },
+        { "time": "20:30", "activity": "Farewell NYC Dinner: Thai Diner or Raoul's (SoHo)", "type": "dining" }
       ]
     },
     {
       "day": 6,
       "date": "2026-12-05",
       "dayOfWeek": "Saturday",
-      "title": "Relaxed Chelsea Morning & Departure",
+      "title": "Relaxed Chelsea / Tribeca Brunch & JFK Departure ☕",
       "schedule": [
-        { "time": "09:00", "activity": "Pack bags & check out of hotel", "type": "logistics" },
-        { "time": "10:00", "activity": "Chelsea wander & brunch at Commerce Inn", "type": "dining" },
-        { "time": "11:00", "activity": "Sunday Morning NYC stroll", "type": "sightseeing" },
-        { "time": "12:00", "activity": "Collect bags from hotel & transfer to JFK Airport", "type": "logistics" },
-        { "time": "18:10", "activity": "Flight BA112 home to LHR", "type": "flight" }
+        { "time": "09:00", "activity": "Pack bags and store with hotel concierge", "type": "logistics" },
+        { "time": "10:00", "activity": "Farewell Brunch at Bubby's (Tribeca - pancake flight) or The Commerce Inn (West Village)", "type": "dining" },
+        { "time": "12:00", "activity": "Last-minute treats & gifts at Eataly Flatiron or Chelsea Market", "type": "shopping" },
+        { "time": "14:00", "activity": "Collect bags at SpringHill Suites & take LIRR from Penn Station + AirTrain to JFK T8", "type": "logistics" },
+        { "time": "18:10", "activity": "Flight home (BA112 departs 18:10)", "type": "flight" }
       ]
     }
   ],
   "highlightsAndLists": {
     "bakeriesAndEats": [
       "Peter Pan Doughnut",
+      "Win Son Bakery",
+      "Dominique Ansel Bakery (Cronut)",
+      "Magnolia Bakery (Banana Pudding)",
+      "Veniero's Pasticceria (Cannoli)",
       "Levain Bakery",
       "Bubby's",
-      "Mama's Too (Angry Nona)",
+      "Mama's Too (Angry Nona slice)",
       "Los Tacos No. 1",
       "Apollo Bagels",
-      "Obvio",
-      "Baby Blues Luncheonette"
+      "Smith & Wollensky",
+      "Tokyo Record Bar",
+      "Fiaschetteria Pistoia",
+      "Raoul's",
+      "Thai Diner"
     ],
-    "christmasTrees": [
+    "christmasShowsAndLandmarks": [
+      "Radio City Christmas Spectacular (Rockettes - Fri Dec 4 @ 4:00 PM)",
+      "Rockefeller Center Tree (Lit Dec 2)",
+      "Saks Fifth Avenue Light Show",
+      "Cartier Fifth Ave Red Ribbon",
       "Plaza Hotel Lobby Tree",
+      "DUMBO Archway Tree Lighting (Dec 3 @ 5:30 PM)",
       "NYSE / Wall Street Tree",
-      "Washington Square Park Tree",
-      "Rockefeller Center Tree"
+      "Washington Square Park Tree"
+    ],
+    "christmasBars": [
+      "Miracle on 9th Street at The Cabinet (East Village)",
+      "Oscar Wilde (NoMad / 1 block from hotel)",
+      "Pete's Tavern (Gramercy)",
+      "Lillie's Victorian Establishment (Union Square)",
+      "The Dead Rabbit (Financial District)",
+      "The Lodge at Bryant Park",
+      "Loreley Beer Garden Heated Winter Wonderland (LES)",
+      "A Christmas Parlor at Starchild Rooftop (Midtown)"
     ],
     "holidayMarkets": [
-      "Grand Central Holiday Fair",
+      "Bryant Park Winter Village (Skating & No Chewing Allowed)",
+      "Grand Central Holiday Fair & Transit Museum Train Show",
       "Union Square Holiday Market",
-      "Bryant Park Winter Village",
-      "Williamsburg Winter Village"
-    ],
-    "barsAndSpecialty": [
-      "The Dead Rabbit",
-      "The Lavaux Fondue",
-      "Glace (Frozen Hot Chocolate)",
-      "No Chewing Allowed (Bryant Park)"
+      "Oculus Holiday Market"
     ]
   }
 };
